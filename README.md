@@ -36,8 +36,8 @@ Then open the GUI, go to **Filters**, and enable **Pen Scroll**.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Modifier Button | `1` | Which pen button starts scrolling, counting from 1. |
-| Dead Zone | `12` px | How far the pen must be held from the anchor before scrolling starts. |
-| Speed | `15` notches/s | Scroll speed when the pen is held 100 px past the dead zone. |
+| Dead Zone | `3` px | How far the pen must be held from the anchor before scrolling starts. |
+| Speed | `20` notches/s | Scroll speed when the pen is held 100 px past the dead zone. |
 | Invert Direction | off | Moves the content with the pen instead of against it. |
 | Horizontal Scrolling | off | Also scrolls sideways from horizontal displacement. |
 
