@@ -49,16 +49,16 @@ namespace PenScroll
 
         [Property("Dead Zone")]
         [Unit("px")]
-        [DefaultPropertyValue(12f)]
+        [DefaultPropertyValue(3f)]
         [ToolTip("How far the pen must be held from the anchor before scrolling starts.")]
-        public float DeadZone { get; set; } = 12f;
+        public float DeadZone { get; set; } = 3f;
 
         [Property("Speed")]
         [Unit("notches/s")]
-        [DefaultPropertyValue(15f)]
+        [DefaultPropertyValue(20f)]
         [ToolTip("Scroll speed when the pen is held 100 px past the dead zone.\n\n" +
                  "Twice that distance scrolls twice as fast.")]
-        public float Speed { get; set; } = 15f;
+        public float Speed { get; set; } = 20f;
 
         [BooleanProperty("Invert Direction", "Scroll the content with the pen instead of against it.")]
         [DefaultPropertyValue(false)]
