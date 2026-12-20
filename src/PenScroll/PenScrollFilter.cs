@@ -38,7 +38,7 @@ namespace PenScroll
         /// <summary>Post-transform, so reports arrive in screen pixels rather than tablet units.</summary>
         public PipelinePosition Position => PipelinePosition.PostTransform;
 
-        public event Action<IDeviceReport>? Emit;
+        public event Action<IDeviceReport?>? Emit;
 
         [Property("Modifier Button")]
         [DefaultPropertyValue(1)]
@@ -89,7 +89,7 @@ namespace PenScroll
         private int _residualVertical;
         private int _residualHorizontal;
 
-        public void Consume(IDeviceReport report)
+        public void Consume(IDeviceReport? report)
         {
             try
             {

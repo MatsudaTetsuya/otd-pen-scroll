@@ -6,7 +6,7 @@ The further out you hold it, the faster it scrolls, and holding still keeps it s
 ## Requirements
 
 - Linux
-- OpenTabletDriver **0.6.7**, with the output mode set to **Absolute Mode**
+- OpenTabletDriver **0.6.8** or later in the 0.6 series, with the output mode set to **Absolute Mode**
 
 ### Absolute Mode is required
 
@@ -46,7 +46,7 @@ The plugin does not consume the button press, so anything bound to it still fire
 
 ## Building
 
-Requires the .NET 8 SDK:
+Requires the .NET 10 SDK:
 
 ```console
 $ dotnet publish src/PenScroll/PenScroll.csproj -c Release -o publish
